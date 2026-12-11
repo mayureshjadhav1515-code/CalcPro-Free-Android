@@ -1,0 +1,187 @@
+<resources>
+    <string name="app_name">CalcPro</string>
+    <string name="app_tagline">सर्वसमावेशक मोफत कॅल्क्युलेटर</string>
+    <string name="free_badge">१००% मोफत • ऑफलाइन उपलब्ध</string>
+
+    <!-- Navigation & Home -->
+    <string name="nav_back">मागे</string>
+    <string name="home_welcome_title">CalcPro</string>
+    <string name="home_welcome_subtitle">अचूक कॅल्क्युलेटर आणि कन्व्हर्टर — कायमचे पूर्णपणे मोफत</string>
+    <string name="home_section_calculators">कॅल्क्युलेटर</string>
+    <string name="home_section_converters">कन्व्हर्टर</string>
+    <string name="home_section_tools">इतिहास आणि सेटिंग्ज</string>
+    <string name="home_recent_calculation">अलीकडील गणना</string>
+    <string name="home_no_recent">अद्याप कोणतीही गणना नाही. सुरू करण्यासाठी खालील साधन निवडा.</string>
+
+    <!-- Tool Cards -->
+    <string name="tool_standard">सामान्य कॅल्क्युलेटर</string>
+    <string name="tool_standard_desc">दैनिक बेरीज, वजाबाकी, कंस आणि टक्केवारी</string>
+    <string name="tool_scientific">वैज्ञानिक कॅल्क्युलेटर</string>
+    <string name="tool_scientific_desc">त्रिकोणमिती, लॉग, वर्गमूळ, फॅक्टोरियल आणि DEG/RAD</string>
+    <string name="tool_gst">GST कॅल्क्युलेटर</string>
+    <string name="tool_gst_desc">0%, 5%, 12%, 18%, 28% GST जोडा किंवा काढा</string>
+    <string name="tool_discount">सवलत कॅल्क्युलेटर</string>
+    <string name="tool_discount_desc">एकच व दुहेरी सवलत आणि एकूण बचत</string>
+    <string name="tool_unit">एकक कन्व्हर्टर</string>
+    <string name="tool_unit_desc">लांबी, वजन, तापमान, क्षेत्रफळ, आकारमान, वेळ व डेटा</string>
+    <string name="tool_currency">चलन कन्व्हर्टर</string>
+    <string name="tool_currency_desc">INR, USD, EUR व इतर चलनांचे थेट दर</string>
+    <string name="tool_history">गणना इतिहास</string>
+    <string name="tool_history_desc">मागील उत्तरे पहा, पुन्हा वापरा आणि कॉपी करा</string>
+    <string name="tool_settings">सेटिंग्ज</string>
+    <string name="tool_settings_desc">थीम, इंग्रजी / मराठी भाषा आणि अ‍ॅप माहिती</string>
+
+    <!-- Standard & Scientific Calculator -->
+    <string name="calc_copy_result">उत्तर कॉपी करा</string>
+    <string name="calc_copied">उत्तर क्लिपबोर्डवर कॉपी केले</string>
+    <string name="calc_history_btn">इतिहास</string>
+    <string name="calc_clear_all">AC</string>
+    <string name="calc_delete">DEL</string>
+    <string name="calc_equals">=</string>
+    <string name="calc_mode_deg">DEG</string>
+    <string name="calc_mode_rad">RAD</string>
+    <string name="calc_error_div_zero">शून्याने भागता येत नाही</string>
+    <string name="calc_error_invalid">अवैध समीकरण</string>
+    <string name="calc_error_domain">गणितीय क्षेत्र त्रुटी</string>
+    <string name="calc_empty_hint">0</string>
+
+    <!-- GST Calculator -->
+    <string name="gst_title">GST कॅल्क्युलेटर</string>
+    <string name="gst_amount_label">रक्कम प्रविष्ट करा</string>
+    <string name="gst_amount_hint">उदा. 1000</string>
+    <string name="gst_mode_add">GST जोडा (+)</string>
+    <string name="gst_mode_remove">GST काढा (-)</string>
+    <string name="gst_exclusive_note">मूळ रकमेवर GST जोडून अंतिम किंमत मोजते</string>
+    <string name="gst_inclusive_note">एकूण रकमेतून मूळ रक्कम व GST वेगळा करते</string>
+    <string name="gst_rate_label">GST दर निवडा</string>
+    <string name="gst_original_amount">मूळ रक्कम (GST शिवाय)</string>
+    <string name="gst_tax_amount">GST रक्कम (%1$s%%)</string>
+    <string name="gst_cgst_sgst">CGST (%1$s%%) + SGST (%1$s%%)</string>
+    <string name="gst_final_amount">अंतिम रक्कम (GST सह)</string>
+    <string name="gst_save_history">इतिहासात जतन करा</string>
+    <string name="gst_saved_msg">गणना इतिहासात जतन केली</string>
+    <string name="gst_invalid_amount">योग्य रक्कम प्रविष्ट करा</string>
+
+    <!-- Discount Calculator -->
+    <string name="discount_title">सवलत कॅल्क्युलेटर</string>
+    <string name="discount_original_price">मूळ किंमत</string>
+    <string name="discount_percent_label">पहिली सवलत (%)</string>
+    <string name="discount_second_percent_label">अतिरिक्त सवलत (%) — ऐच्छिक</string>
+    <string name="discount_add_extra">अतिरिक्त सवलत जोडा</string>
+    <string name="discount_remove_extra">अतिरिक्त सवलत काढा</string>
+    <string name="discount_amount_label">एकूण सवलत रक्कम</string>
+    <string name="discount_final_price">अंतिम किंमत</string>
+    <string name="discount_savings">तुमची बचत</string>
+    <string name="discount_effective_rate">प्रभावी सवलत: %1$s%%</string>
+    <string name="discount_invalid_input">योग्य किंमत आणि सवलत (0–100%) प्रविष्ट करा</string>
+
+    <!-- Unit Converter -->
+    <string name="unit_title">एकक कन्व्हर्टर</string>
+    <string name="unit_input_label">रूपांतरित करायचे मूल्य</string>
+    <string name="unit_from">पासून</string>
+    <string name="unit_to">पर्यंत</string>
+    <string name="unit_swap">एकके बदला</string>
+    <string name="unit_result_label">रूपांतरित उत्तर</string>
+    <string name="unit_cat_length">लांबी</string>
+    <string name="unit_cat_weight">वजन</string>
+    <string name="unit_cat_temperature">तापमान</string>
+    <string name="unit_cat_area">क्षेत्रफळ</string>
+    <string name="unit_cat_volume">आकारमान</string>
+    <string name="unit_cat_time">वेळ</string>
+    <string name="unit_cat_data">डेटा</string>
+
+    <!-- Unit Names -->
+    <string name="unit_mm">मिलीमीटर (mm)</string>
+    <string name="unit_cm">सेंटीमीटर (cm)</string>
+    <string name="unit_m">मीटर (m)</string>
+    <string name="unit_km">किलोमीटर (km)</string>
+    <string name="unit_in">इंच (in)</string>
+    <string name="unit_ft">फूट (ft)</string>
+    <string name="unit_yd">यार्ड (yd)</string>
+    <string name="unit_mi">मैल (mi)</string>
+    <string name="unit_mg">मिलीग्रॅम (mg)</string>
+    <string name="unit_g">ग्रॅम (g)</string>
+    <string name="unit_kg">किलोग्रॅम (kg)</string>
+    <string name="unit_t">टन (t)</string>
+    <string name="unit_lb">पाउंड (lb)</string>
+    <string name="unit_oz">औंस (oz)</string>
+    <string name="unit_c">सेल्सिअस (°C)</string>
+    <string name="unit_f">फॅरेनहाइट (°F)</string>
+    <string name="unit_k">केल्व्हिन (K)</string>
+    <string name="unit_sqm">चौरस मीटर (m²)</string>
+    <string name="unit_sqkm">चौरस किलोमीटर (km²)</string>
+    <string name="unit_sqft">चौरस फूट (ft²)</string>
+    <string name="unit_acre">एकर</string>
+    <string name="unit_ha">हेक्टर (ha)</string>
+    <string name="unit_ml">मिलीलीटर (mL)</string>
+    <string name="unit_l">लीटर (L)</string>
+    <string name="unit_cum">घन मीटर (m³)</string>
+    <string name="unit_gal">गॅलन (US gal)</string>
+    <string name="unit_sec">सेकंद (s)</string>
+    <string name="unit_min">मिनिट (min)</string>
+    <string name="unit_hr">तास (hr)</string>
+    <string name="unit_day">दिवस</string>
+    <string name="unit_week">आठवडा</string>
+    <string name="unit_byte">बाईट (B)</string>
+    <string name="unit_kb">किलोबाईट (KB)</string>
+    <string name="unit_mb">मेगाबाईट (MB)</string>
+    <string name="unit_gb">गिगाबाईट (GB)</string>
+    <string name="unit_tb">टेराबाईट (TB)</string>
+
+    <!-- Currency Converter -->
+    <string name="currency_title">चलन कन्व्हर्टर</string>
+    <string name="currency_amount">रक्कम</string>
+    <string name="currency_from">मूळ चलन</string>
+    <string name="currency_to">लक्ष्य चलन</string>
+    <string name="currency_swap">चलने अदलाबदल करा</string>
+    <string name="currency_rate_info">1 %1$s = %2$s %3$s</string>
+    <string name="currency_last_updated">शेवटचे अद्यतन: %1$s</string>
+    <string name="currency_loading">थेट विनिमय दर आणत आहे…</string>
+    <string name="currency_offline_title">इंटरनेट उपलब्ध नाही</string>
+    <string name="currency_offline_message">थेट विनिमय दर मिळू शकले नाहीत. कृपया इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा. जुने दर थेट म्हणून दाखवले जात नाहीत.</string>
+    <string name="currency_retry">पुन्हा प्रयत्न करा</string>
+    <string name="currency_refresh">दर रीफ्रेश करा</string>
+    <string name="currency_source_note">थेट दर: open.er-api.com</string>
+
+    <!-- History -->
+    <string name="history_title">गणना इतिहास</string>
+    <string name="history_clear_all">सर्व साफ करा</string>
+    <string name="history_clear_confirm_title">सर्व इतिहास साफ करायचा का?</string>
+    <string name="history_clear_confirm_msg">यामुळे सर्व जतन केलेल्या गणना कायमच्या हटवल्या जातील.</string>
+    <string name="history_confirm">साफ करा</string>
+    <string name="history_cancel">रद्द करा</string>
+    <string name="history_empty_title">गणना इतिहास रिकामा आहे</string>
+    <string name="history_empty_desc">सामान्य, वैज्ञानिक, GST, सवलत, एकक आणि चलन साधनांमधील गणना येथे आपोआप दिसतील.</string>
+    <string name="history_reuse">पुन्हा वापरा</string>
+    <string name="history_copy">कॉपी करा</string>
+    <string name="history_delete">हटवा</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="settings_appearance">दिसणे</string>
+    <string name="settings_theme">अ‍ॅप थीम</string>
+    <string name="theme_light">लाइट थीम</string>
+    <string name="theme_dark">डार्क थीम</string>
+    <string name="theme_system">सिस्टम डिफॉल्ट</string>
+    <string name="settings_language">भाषा</string>
+    <string name="lang_english">English</string>
+    <string name="lang_marathi">मराठी (Marathi)</string>
+    <string name="settings_data">डेटा व्यवस्थापन</string>
+    <string name="settings_manage_history">गणना इतिहास</string>
+    <string name="settings_history_count">%1$d जतन नोंदी</string>
+    <string name="settings_about_section">अ‍ॅपबद्दल आणि मदत</string>
+    <string name="settings_about">CalcPro बद्दल</string>
+    <string name="settings_privacy">गोपनीयता धोरण</string>
+    <string name="settings_share">अ‍ॅप शेअर करा</string>
+    <string name="settings_rate">अ‍ॅपला रेट करा</string>
+    <string name="settings_version">अ‍ॅप आवृत्ती</string>
+    <string name="settings_version_value">1.0.0</string>
+    <string name="about_description">CalcPro हे १००% मोफत, अचूक आणि सर्वसमावेशक अँड्रॉइड कॅल्क्युलेटर अ‍ॅप आहे. यात Room डेटाबेसद्वारे स्थानिक इतिहास आणि ऑफलाइन साधने आहेत. कोणतेही शुल्क किंवा लॉक केलेले फीचर्स नाहीत.</string>
+    <string name="privacy_policy_text">CalcPro तुमच्या गोपनीयतेचा आदर करते.\n\n• सर्व गणना आणि इतिहास Room डेटाबेसद्वारे तुमच्या डिव्हाइसवरच सुरक्षित ठेवले जातात.\n• थीम आणि भाषा प्राधान्ये DataStore मध्ये स्थानिकरीत्या जतन केली जातात.\n• इंटरनेट वापर फक्त चलन कन्व्हर्टरमध्ये थेट विनिमय दर आणण्यासाठी केला जातो.\n• CalcPro कोणताही वैयक्तिक डेटा बाह्य सर्व्हरवर पाठवत नाही किंवा विकत नाही.</string>
+    <string name="share_text">CalcPro वापरून पहा – Android साठी १००% मोफत सर्वसमावेशक कॅल्क्युलेटर (सामान्य, वैज्ञानिक, GST, सवलत, एकक व चलन कन्व्हर्टर)!</string>
+    <string name="share_chooser_title">CalcPro शेअर करा</string>
+    <string name="rate_dialog_title">CalcPro ला रेट करा</string>
+    <string name="rate_dialog_message">CalcPro आवडले का? सर्व सुविधा १००% मोफत आहेत. तुम्ही कधीही स्टोअर पेज उघडून अभिप्राय देऊ शकता.</string>
+    <string name="rate_open_store">स्टोअर उघडा</string>
+    <string name="close">बंद करा</string>
+</resources>

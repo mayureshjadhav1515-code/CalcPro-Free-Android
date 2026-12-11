@@ -1,0 +1,6 @@
+{
+  "name": "CalcPro",
+  "description": "All-in-One Calculator with Standard, Scientific, GST, Discount, Unit Converter, Currency Converter, History, and English/Marathi support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
